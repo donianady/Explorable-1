@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<html>
+    <head>
+        <link rel="stylesheet" href="style.css">
+        <script src="script.js" defer></script>
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<tittle>Clocks</tittle>
+    </head>
+    <body>
+        <input type="range" id="slider" min="6" max="18" value="12">
+        <p>Diameter: <span id="sizeLabel">10</span> inches</p>
+<p>Area: <span id="area">79</span> square inches</p>
+        <h1>Why clocks go clockwise?</h1>
+<section id="player">
+    <h3>Haven't you wonder why clocks go clockwise?</h3>
+    <p>Move the sun and find out!</p>
+    <a href="#sun">Play!</a>
+</section>
+<section id="sun">
+    <h2>Move the sun</h2>
+    <div id="sky">
+        <div id="sunball"></div>
+      <div id="shadow"></div>
+      <div id="stick"></div>
+    </div>
+    <label for="slider">Time of the day</label>
+    <input type="range" id="slider" min="6" max="18" step="0.25" value="12">
+    <p id="time">12:00</p>
+    <button id="hemisphere">North</button>
+</section>
+<section id="backstory">
+    <h1>The backstory</h1>
+    <h3>Can you imagine how this started? It starts with shadows!</h3>
+    <p>Before mechanical clocks, people used sundials. Ancient Egyptions used them more than 3000 years ago.</p>
+<article>
+    <h3>The north decides</h3>
+    <p>In the Northern Hemisphere, the shadow on a flat sundial turns the way we now call clockwise.</p>
+</article>
+<article>
+    <h3>Clocks copied the sundial</h3>
+    <p>When Europeans built mechanical clocks, around 1300, most makers moved the hand the familiar way.</p>
+</article>
+<article>
+      <h3>It could have been the opposite</h3>
+      <p>South of the tropics, a flat sundial's shadow turns the other way.</p>
+    </article>
+    <article>
+      <h3>Some clocks rebel</h3>
+      <p>Clocks in Florence, Prague and Bolivia run backwards.</p>
+    </article>
+</section>
+<script src="script.js"></script>
+    </body>
+</html>

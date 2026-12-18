@@ -1,0 +1,132 @@
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    text-align: center;
+    color: #333333;
+    margin: 0;
+}
+section {
+    box-sizing: border-box;
+    min-height: auto;
+    padding: 40px 20px;
+}
+h1 {
+    font-size: 40px;
+}
+h2 {
+    font-size: 30px;
+}
+button {
+    background-color: white;
+    font-size: 20px;
+    padding: 10px;
+    margin: 5px;
+    border: 2px solid #333333;
+    border-radius: 10px;
+    cursor: pointer;
+}
+button:hover {
+    background-color: #e2e2e2;
+}
+#player a {
+    background-color: #ff8c42;
+    color: white;
+    display: inline-block;
+    padding: 15px 40px;
+    border-radius: 30px;
+    text-decoration: none;
+    font-size: 22px;
+}
+#sun {
+    background-color: #b1defa;
+}
+#sky {
+    background-color: #f5e1b4;
+    position: relative;
+    width: 250px;
+    height: 250px;
+    margin: 20px auto;
+    border: 5px solid #977945;
+    border-radius: 50%;
+}
+#sunball {
+    position: absolute;
+    width: 40px;
+    height: 40px;
+    background-color: orange;
+    border-radius: 50%;
+    box-shadow: 0 0 20px yellow;
+}
+#shadow {
+    position: absolute;
+    width: 6px;
+    height: 100px;
+    left: 145px;
+    top: 50px;
+    background-color: #555555;
+    transform-origin: bottom center;
+}
+#stick {
+    position: absolute;
+    width: 20px;
+    height: 20px;
+    left: 140px;
+    top: 140px;
+    background-color: #5a3e1b;
+    border-radius: 50%;
+}
+#slider {
+    width: 250px;
+}
+#time {
+    font-size: 30px;
+    font-weight: bold;
+}
+#backstory {
+    background-color: #fff6e6;
+}
+article {
+    max-width: 600px;
+    text-align:start;
+}
+#clock {
+  position: relative;
+  width: 220px;
+  height: 220px;
+  margin: 20px auto;
+  background-color: white;
+  border: 6px solid #333333;
+  border-radius: 50%;
+}
+.number {
+    position: absolute;
+    width: 30px;
+    height: 20px;
+    font-weight: bold;
+}
+#hour-hand {
+    position: absolute;
+    width: 10px;
+    height: 50px;
+    left: 110px;
+    top: 50px;
+    background-color: black;
+    transform-origin: bottom center;
+}
+#minute-hand {
+    position: absolute;
+    width: 5px;
+    height: 80px;
+    left: 110px;
+    top: 30px;
+    background-color: red;
+    transform-origin: bottom center;
+}
+
+#quiz {
+    background-color: #f0e9dc;
+    padding: 40px;
+}
+
+#answers button {
+    min-width: 90px;
+}
